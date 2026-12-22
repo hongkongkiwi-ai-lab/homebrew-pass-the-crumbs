@@ -1,7 +1,7 @@
 class PassTheCrumbs < Formula
   desc "Share source-checked Git notes between coding agents"
   homepage "https://github.com/hongkongkiwi-ai-lab/pass-the-crumbs"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   livecheck do
@@ -16,23 +16,23 @@ class PassTheCrumbs < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/hongkongkiwi-ai-lab/pass-the-crumbs/releases/download/v0.1.0/pass-the-crumbs-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ec83f97f438caf588282f6e474c70038d49660ce11439ef1bad7fd275d787d97"
+      url "https://github.com/hongkongkiwi-ai-lab/pass-the-crumbs/releases/download/v0.2.0/pass-the-crumbs-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "1b914e825f249cc25b10c34a781cd57539b42aab3a8934f847844a3323291f5b"
     end
     on_intel do
-      url "https://github.com/hongkongkiwi-ai-lab/pass-the-crumbs/releases/download/v0.1.0/pass-the-crumbs-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "bed966d5110bbc882cee24e84342f907a88d85b667fe1f57dc5e7aaa70eabf93"
+      url "https://github.com/hongkongkiwi-ai-lab/pass-the-crumbs/releases/download/v0.2.0/pass-the-crumbs-v0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "7ac699e61ca79b7f609d6336b0f2d82d0c8e404464916fc701af80f91722d20c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hongkongkiwi-ai-lab/pass-the-crumbs/releases/download/v0.1.0/pass-the-crumbs-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cade41e3e44784ebb114cfb7d69d892d88a68d96b40f71571f9af3425f4998c2"
+      url "https://github.com/hongkongkiwi-ai-lab/pass-the-crumbs/releases/download/v0.2.0/pass-the-crumbs-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "216c86e05cc8b14fd36092e2ebf35f86f9378012341ef27b20580d7a1086a683"
     end
     on_intel do
-      url "https://github.com/hongkongkiwi-ai-lab/pass-the-crumbs/releases/download/v0.1.0/pass-the-crumbs-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "deeb4e50affb5e35669af8a397145d4785e790e13da349168b503849d4b71a26"
+      url "https://github.com/hongkongkiwi-ai-lab/pass-the-crumbs/releases/download/v0.2.0/pass-the-crumbs-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9b09cde06cd7e74e5b1e2f265f15ba26f730d85ae48e526a47917660d2048171"
     end
   end
 
@@ -45,7 +45,7 @@ class PassTheCrumbs < Formula
   end
 
   test do
-    assert_match "crumbs 0.1.0", shell_output("#{bin}/crumbs --version")
+    assert_match "crumbs 0.2.0", shell_output("#{bin}/crumbs --version")
     assert_match "crumbs find", shell_output("#{bin}/crumbs --help")
   end
 end
