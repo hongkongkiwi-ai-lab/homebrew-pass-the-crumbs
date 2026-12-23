@@ -1,11 +1,10 @@
-# Pass the Crumbs Homebrew tap
+# Moved to hongkongkiwi-ai-lab/tap
 
-Prebuilt [Pass the Crumbs](https://github.com/hongkongkiwi-ai-lab/pass-the-crumbs) for macOS and Linux, on Apple Silicon, ARM64 and x86-64.
+This tap is no longer updated. `pass-the-crumbs` now lives in [hongkongkiwi-ai-lab/homebrew-tap](https://github.com/hongkongkiwi-ai-lab/homebrew-tap):
 
 ```sh
-brew install hongkongkiwi-ai-lab/pass-the-crumbs/pass-the-crumbs
-crumbs --version
-crumbs find benchmark
+brew untap hongkongkiwi-ai-lab/pass-the-crumbs
+brew install hongkongkiwi-ai-lab/tap/pass-the-crumbs
 ```
 
-The updater reads published GitHub Release checksums every six hours. Run `ruby scripts/update-formula.rb` to refresh locally.
+If `pass-the-crumbs` is still installed from this tap, run `brew uninstall pass-the-crumbs` first: `brew untap` refuses while a formula of the tap is installed.
